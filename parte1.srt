@@ -86,7 +86,7 @@ entre os convidados…
 se estilhaçar.
 
 21
-00:02:39,460 --> 00:02:43,966
+00:02:39,460 --> 00:02:43,970
 {\an8}Repeti a mim mesma que era só uma provação, que
 Deus apenas me testava, mas achei que não
 aguentaria muito mais.
@@ -168,12 +168,12 @@ serva…
 alguém.
 
 39
-00:04:02,000 --> 00:04:07,778
+00:04:02,000 --> 00:04:07,780
 {\an8}Fiz o que uma santa — o que a filha de Deus —
 jamais deve fazer.
 
 40
-00:04:07,778 --> 00:04:11,790
+00:04:07,780 --> 00:04:11,790
 {\an8}E naquele instante cometi um pecado maior que o
 de qualquer outro naquele salão.
 
@@ -331,11 +331,11 @@ vocês também.
 {\an8}…
 
 74
-00:06:51,000 --> 00:06:53,727
+00:06:51,000 --> 00:06:53,730
 {\an8}(Não estou nos meus dias hoje.
 
 75
-00:06:53,727 --> 00:06:58,099
+00:06:53,730 --> 00:06:58,100
 {\an8}Se bem que isso não devia ser surpresa,
 considerando que dia é hoje.)
 
@@ -390,7 +390,7 @@ povo comum.
 se sustentava antes mesmo dos impostos.
 
 87
-00:07:52,940 --> 00:07:55,378
+00:07:52,940 --> 00:07:55,380
 {\an8}Não dava pra andar três passos nos cortiços sem
 ouvir alguém amaldiçoar o lorde.
 
@@ -547,18 +547,18 @@ possível pro nosso lado.
 surpreendentemente fácil.
 
 115
-00:10:42,020 --> 00:10:43,884
+00:10:42,020 --> 00:10:43,880
 {\an8}Eles são homens de negócios, e os escravos, sua
 mercadoria.
 
 116
-00:10:46,000 --> 00:10:53,508
+00:10:46,000 --> 00:10:53,510
 {\an8}Embora a maioria não desse a mínima pro que
 acontecia com os escravos depois de receber o
 pagamento, havia vários que ficavam…
 
 117
-00:10:53,508 --> 00:10:54,894
+00:10:53,510 --> 00:10:54,890
 {\an8}descontentes ao saber que sua preciosa
 mercadoria era desperdiçada.
 
@@ -686,12 +686,12 @@ escravos.
 {\an8}Era um maldito banquete de sangue.
 
 142
-00:13:03,000 --> 00:13:07,357
+00:13:03,000 --> 00:13:07,360
 {\an8}Qualquer erro, por menor que fosse, rendia um
 castigo severo.
 
 143
-00:13:07,357 --> 00:13:10,541
+00:13:07,360 --> 00:13:10,540
 {\an8}Se Barnier estivesse num dia especialmente ruim,
 ele mesmo espancava o culpado.
 
@@ -758,12 +758,12 @@ mosquito.
 batido num muro.
 
 157
-00:14:20,000 --> 00:14:26,667
+00:14:20,000 --> 00:14:26,670
 {\an8}Passei uma semana inteira tentando, sem sucesso,
 convencer uma única alma a ajudar na revolta.
 
 158
-00:14:26,667 --> 00:14:27,778
+00:14:26,670 --> 00:14:27,780
 {\an8}Bem quando comecei a temer que não daria certo…
 
 159
@@ -828,25 +828,25 @@ logo percebi que serviam pra disfarçar o cheiro
 de sangue.
 
 171
-00:15:36,500 --> 00:15:41,708
+00:15:36,500 --> 00:15:41,710
 {\an8}Uma mesa comprida estava coberta de pratos
 empilhados com carne vermelho-escura e
 reluzente.
 
 172
-00:15:41,708 --> 00:15:43,306
+00:15:41,710 --> 00:15:43,310
 {\an8}Os nobres zombavam de nós, lambendo os lábios,
 enquanto entrávamos.
 
 173
-00:15:45,500 --> 00:15:54,522
+00:15:45,500 --> 00:15:54,520
 {\an8}O contraste entre os modos graciosos e treinados
 dos nobres e o banquete grotesco que devoravam
 era tão bizarro que fiquei paralisado,
 estupefato.
 
 174
-00:15:54,522 --> 00:15:54,878
+00:15:54,520 --> 00:15:54,880
 {\an8}Não sobrou nem espaço pra raiva.
 
 175
@@ -888,11 +888,11 @@ mais emocionante?
 bárbaros como esse!
 
 183
-00:16:35,500 --> 00:16:38,979
+00:16:35,500 --> 00:16:38,980
 {\an8}Calma, calma, dê um desconto ao pobre coitado.
 
 184
-00:16:38,979 --> 00:16:42,366
+00:16:38,980 --> 00:16:42,370
 {\an8}Não se pode esperar que um escravo sem instrução
 domine as boas maneiras.
 
@@ -986,7 +986,7 @@ alguma coisa?
 {\an8}Só me lembrei porque veio muito bem recomendado.
 
 205
-00:18:13,000 --> 00:18:21,333
+00:18:13,000 --> 00:18:21,330
 {\an8}O mercador de escravos disse que você descende
 de uma linhagem de guerreiros que fizeram fama
 lutando no antigo Coliseu.
@@ -1249,12 +1249,12 @@ trabalho de fazer apostas.
 {\an8}E-Espera! Qual é o sentido disso—?!
 
 260
-00:22:49,000 --> 00:22:55,804
+00:22:49,000 --> 00:22:55,800
 {\an8}Devagar, Gratien se agachou — e no segundo
 seguinte saltou sobre mim feito um tigre.
 
 261
-00:22:55,804 --> 00:22:59,889
+00:22:55,800 --> 00:22:59,890
 {\an8}Ouviu-se um sibilo no ar e, antes que eu pudesse
 sequer arfar, ele estava a centímetros de mim.
 
@@ -1269,12 +1269,12 @@ no meio da descida, mas o golpe tinha muito mais
 peso do que eu esperava.
 
 264
-00:23:15,000 --> 00:23:19,653
+00:23:15,000 --> 00:23:19,650
 {\an8}O impacto fez minhas mãos arderem e meus joelhos
 fraquejarem.
 
 265
-00:23:19,653 --> 00:23:21,753
+00:23:19,650 --> 00:23:21,750
 {\an8}Cerrei os dentes, tentando ao menos manter minha
 posição.
 
@@ -1319,12 +1319,12 @@ equilíbrio, ele estocou contra mim!
 tive como contra-atacar.
 
 274
-00:24:02,500 --> 00:24:06,611
+00:24:02,500 --> 00:24:06,610
 {\an8}Enquanto isso, um sorriso largo e zombeteiro se
 abriu no rosto de Gratien.
 
 275
-00:24:06,611 --> 00:24:07,489
+00:24:06,610 --> 00:24:07,490
 {\an8}Ele parecia estar se divertindo como nunca.
 
 276
@@ -1755,13 +1755,13 @@ vinha a seguir.
 reflexo.
 
 372
-00:31:06,000 --> 00:31:11,281
+00:31:06,000 --> 00:31:11,280
 {\an8}Não era tão convencido a ponto de achar que
 aquilo significava que eu estava levando a
 melhor.
 
 373
-00:31:11,281 --> 00:31:13,508
+00:31:11,280 --> 00:31:13,510
 {\an8}Por mais que eu odiasse admitir, ele tinha todas
 as vantagens imagináveis sobre mim.
 
@@ -1806,12 +1806,12 @@ parar.
 {\an8}(Na mosca!)
 
 383
-00:31:57,000 --> 00:32:02,433
+00:31:57,000 --> 00:32:02,430
 {\an8}Um tinido, como o badalar de um sino, ecoou pelo
 salão quando nossas lâminas se chocaram.
 
 384
-00:32:02,433 --> 00:32:04,878
+00:32:02,430 --> 00:32:04,880
 {\an8}Um som muito mais limpo e satisfatório do que
 quando eu mal conseguia acompanhá-lo.
 
@@ -1896,12 +1896,12 @@ clara.
 espada.
 
 403
-00:33:32,500 --> 00:33:39,802
+00:33:32,500 --> 00:33:39,800
 {\an8}Após meia dúzia desses choques, travamos as
 lâminas, trocamos empurrões e recuamos um pouco.
 
 404
-00:33:39,802 --> 00:33:40,530
+00:33:39,800 --> 00:33:40,530
 {\an8}Depois, partimos pra cima de novo.
 
 405
@@ -1934,12 +1934,12 @@ preocupar.
 {\an8}Sem medo de a espada dele sair do rumo.
 
 411
-00:34:12,000 --> 00:34:16,789
+00:34:12,000 --> 00:34:16,790
 {\an8}Após mais vários choques ferozes, nos
 aproximamos de novo.
 
 412
-00:34:16,789 --> 00:34:18,759
+00:34:16,790 --> 00:34:18,760
 {\an8}A essa altura, nós dois já estávamos bem
 ofegantes.
 
@@ -2066,12 +2066,12 @@ certo?!)
 que eu não aguentaria…)
 
 439
-00:36:49,500 --> 00:36:53,865
+00:36:49,500 --> 00:36:53,860
 {\an8}(O plano dele até que deu certo dentro do
 possível.
 
 440
-00:36:53,865 --> 00:36:56,641
+00:36:53,860 --> 00:36:56,640
 {\an8}Um pedaço caiu perto de Barnier e o outro cravou
 numa mesa.)
 
@@ -2143,12 +2143,12 @@ recompensa por tão belo espetáculo.
 {\an8}Opa! Que tipo de recompensa?
 
 455
-00:38:09,000 --> 00:38:14,969
+00:38:09,000 --> 00:38:14,970
 {\an8}Uma que certamente vai agradá-los: as sobras do
 banquete de hoje.
 
 456
-00:38:14,969 --> 00:38:19,170
+00:38:14,970 --> 00:38:19,170
 {\an8}Alta gastronomia na qual meros escravos como
 vocês só sonham em pôr as mãos sujas.
 
@@ -2344,12 +2344,12 @@ espada?
 {\an8}É hereditário ou algo assim?)
 
 499
-00:41:41,000 --> 00:41:47,327
+00:41:41,000 --> 00:41:47,330
 {\an8}O que eu quero entender é qual era seu objetivo
 final nessa farsa toda.
 
 500
-00:41:47,327 --> 00:41:48,121
+00:41:47,330 --> 00:41:48,120
 {\an8}Por que me desafiar pro duelo?
 
 501
@@ -2514,12 +2514,12 @@ rápido de convencer o instinto deles?
 {\an8}Mostra que você é forte.
 
 536
-00:44:33,500 --> 00:44:38,743
+00:44:33,500 --> 00:44:38,740
 {\an8}Ah… Agora estou começando a entender pra que
 serviu o duelo.
 
 537
-00:44:38,743 --> 00:44:40,311
+00:44:38,740 --> 00:44:40,310
 {\an8}Os outros escravos já conhecem a sua força.
 
 538
@@ -2642,11 +2642,11 @@ estou.
 quando falou que tinha desistido da religião…)
 
 564
-00:46:43,000 --> 00:46:45,182
+00:46:43,000 --> 00:46:45,180
 {\an8}E qual é a sua história, garoto?
 
 565
-00:46:45,182 --> 00:46:51,772
+00:46:45,180 --> 00:46:51,770
 {\an8}Aposto que é um aristocrata rico que botou na
 cabeça brincar de herói e impedir o lorde
 malvadão de maltratar os escravos.
@@ -2831,11 +2831,11 @@ reputação.
 conseguido me manter de pé.
 
 606
-00:49:49,000 --> 00:49:50,854
+00:49:49,000 --> 00:49:50,850
 {\an8}E o grandalhão tinha razão.
 
 607
-00:49:50,854 --> 00:49:59,921
+00:49:50,850 --> 00:49:59,920
 {\an8}Não era de um plano brilhante nem de um discurso
 comovente que aquela gente precisava para
 recuperar o brilho nos olhos — era de uma
@@ -2898,13 +2898,13 @@ tática.
 vinham sem a própria escolta.
 
 618
-00:50:55,000 --> 00:51:02,741
+00:50:55,000 --> 00:51:02,740
 {\an8}Mas, depois de passarem quase duas semanas
 vigiando aquela devassidão, os guardas
 começariam a ficar exaustos.
 
 619
-00:51:02,741 --> 00:51:03,067
+00:51:02,740 --> 00:51:03,070
 {\an8}Deixariam de se importar.
 
 620
@@ -3012,11 +3012,11 @@ e baixinha.
 {\an8}E eu gosto que elas sejam meio—
 
 643
-00:52:54,000 --> 00:52:54,793
+00:52:54,000 --> 00:52:54,790
 {\an8}C-Calma aí.
 
 644
-00:52:54,793 --> 00:53:00,791
+00:52:54,790 --> 00:53:00,790
 {\an8}Você está viajando demais se acha que vai
 encontrar sua esposa ideal num bordel dos
 cortiços.
@@ -3206,12 +3206,12 @@ embaixo!
 {\an8}Como é que você ainda não se acostumou com isso?
 
 687
-00:56:20,000 --> 00:56:26,347
+00:56:20,000 --> 00:56:26,350
 {\an8}Sei não… estou com um mau pressentimento. Vou lá
 dar uma olhada.
 
 688
-00:56:26,347 --> 00:56:29,010
+00:56:26,350 --> 00:56:29,010
 {\an8}E nem pense em mexer nas cartas enquanto eu
 estiver fora!
 
@@ -3263,7 +3263,7 @@ lugar que pagasse um pouco melhor.
 a coragem de se chamar de guarda?
 
 700
-00:57:23,760 --> 00:57:25,159
+00:57:23,760 --> 00:57:25,160
 {\an8}Esperava pouca resistência, mas não a esse
 ponto.
 
@@ -3311,12 +3311,12 @@ melhor nisso.)
 estava fazendo a parte dele.
 
 710
-00:58:07,500 --> 00:58:12,481
+00:58:07,500 --> 00:58:12,480
 {\an8}Tirei um pano de cor viva do bolso e o prendi no
 ponto mais alto da torre.
 
 711
-00:58:12,481 --> 00:58:15,382
+00:58:12,480 --> 00:58:15,380
 {\an8}Quando começou a tremular ao vento, voltei minha
 atenção para uma colina distante.
 
@@ -3401,12 +3401,12 @@ desarmados. É só—
 {\an8}Hã?
 
 731
-00:59:32,000 --> 00:59:36,231
+00:59:32,000 --> 00:59:36,230
 {\an8}Hahaha! Desculpa decepcionar, mas estamos
 armados, sim!
 
 732
-00:59:36,231 --> 00:59:38,758
+00:59:36,230 --> 00:59:38,760
 {\an8}Talvez devessem colocar mais uns guardas na
 frente do arsenal!
 
@@ -3539,12 +3539,12 @@ lorde dos ombros.
 {\an8}O objetivo não é matar o lorde.
 
 762
-01:01:47,500 --> 01:01:54,057
+01:01:47,500 --> 01:01:54,060
 {\an8}É dar um golpe forte o bastante pra ele parar de
 fazer tantos banquetes malditos.
 
 763
-01:01:54,057 --> 01:01:54,501
+01:01:54,060 --> 01:01:54,500
 {\an8}Pelo menos por enquanto.
 
 764
@@ -3594,11 +3594,11 @@ onde o lorde dava seu banquete tinha um sabor um
 pouco diferente.
 
 774
-01:02:52,500 --> 01:02:54,263
+01:02:52,500 --> 01:02:54,260
 {\an8}Um burburinho enchia o ambiente.
 
 775
-01:02:54,263 --> 01:02:57,715
+01:02:54,260 --> 01:02:57,720
 {\an8}Nobres murmuravam, recuando, mantendo distância
 uns dos outros, jogando taças no chão.
 
@@ -3682,12 +3682,12 @@ santa!
 {\an8}O quê—?!
 
 793
-01:04:19,000 --> 01:04:24,977
+01:04:19,000 --> 01:04:24,980
 {\an8}Arremessei a espada longa de Gratien contra o
 lorde, arrancando a lâmina das mãos dele.
 
 794
-01:04:24,977 --> 01:04:25,992
+01:04:24,980 --> 01:04:25,990
 {\an8}As duas espadas caíram no chão com estrondo.
 
 795
@@ -3716,7 +3716,7 @@ pelos guardas.
 ataque surpresa, droga!
 
 800
-01:04:47,710 --> 01:04:48,517
+01:04:47,710 --> 01:04:48,520
 {\an8}E a gente tinha a distração perfeita!
 
 801
@@ -3789,12 +3789,12 @@ parte do plano.
 cima dele.
 
 816
-01:05:55,500 --> 01:06:00,135
+01:05:55,500 --> 01:06:00,130
 {\an8}Gratien tinha toda a razão. O lorde estava
 distraído com a garota quando chegamos.
 
 817
-01:06:00,135 --> 01:06:00,670
+01:06:00,130 --> 01:06:00,670
 {\an8}Mas eu joguei essa vantagem fora.
 
 818
@@ -3835,7 +3835,7 @@ caídas e desferindo um golpe de cima para baixo.
 {\an8}Mas minha lâmina só cortou o ar.
 
 826
-01:06:41,370 --> 01:06:51,031
+01:06:41,370 --> 01:06:51,030
 {\an8}Eu achara que ele seria presa fácil, mais um
 nobre obcecado por dinheiro e poder e incapaz de
 se defender, então não consegui esconder o
@@ -3910,12 +3910,12 @@ livrar da escravidão de uma vez por todas!
 {\an8}…
 
 842
-01:08:07,000 --> 01:08:13,824
+01:08:07,000 --> 01:08:13,820
 {\an8}(Ele tem razão. Não tenho nada a ganhar salvando
 a garota.
 
 843
-01:08:13,824 --> 01:08:16,057
+01:08:13,820 --> 01:08:16,060
 {\an8}Só consegui complicar tudo sem necessidade…)
 
 844
@@ -4178,12 +4178,12 @@ saqueados.
 reavaliar a situação.
 
 902
-01:12:36,000 --> 01:12:40,812
+01:12:36,000 --> 01:12:40,810
 {\an8}As coisas tinham avançado desde que cismei de ir
 atrás do lorde.
 
 903
-01:12:40,812 --> 01:12:43,504
+01:12:40,810 --> 01:12:43,500
 {\an8}Muitos escravos já tinham ido, e os guardas
 começavam a se mobilizar.
 
@@ -4241,7 +4241,7 @@ da garota.
 um balançar mole da cabeça.
 
 915
-01:13:44,370 --> 01:13:45,757
+01:13:44,370 --> 01:13:45,760
 {\an8}Era óbvio que ela não tinha condições de andar.
 
 916
@@ -4306,7 +4306,7 @@ sobreviver dia após dia.
 por trás, e me levantei.
 
 930
-01:14:45,820 --> 01:14:47,567
+01:14:45,820 --> 01:14:47,570
 {\an8}Sentia sua respiração, embora fraca, no meu
 ouvido.
 
@@ -4464,12 +4464,12 @@ nojo, cara.
 {\an8}Juro por Deus!
 
 967
-01:17:57,000 --> 01:18:03,771
+01:17:57,000 --> 01:18:03,770
 {\an8}O que eu quero saber é: o que você pretende
 fazer com os escravos que libertou?
 
 968
-01:18:03,771 --> 01:18:04,323
+01:18:03,770 --> 01:18:04,320
 {\an8}Eles não podem ficar aqui.
 
 969
@@ -4507,12 +4507,12 @@ simplesmente… abandona?
 {\an8}Não sou nenhum riquinho bancando o herói.
 
 977
-01:18:38,500 --> 01:18:42,152
+01:18:38,500 --> 01:18:42,150
 {\an8}Dei a sabe-se lá quantas pessoas a chance de
 mudar de vida.
 
 978
-01:18:42,152 --> 01:18:43,400
+01:18:42,150 --> 01:18:43,400
 {\an8}Acho que fiz um ótimo trabalho, se quer saber.
 
 979
@@ -4572,7 +4572,7 @@ pessoal lá —
 verdade…
 
 992
-01:19:34,130 --> 01:19:37,576
+01:19:34,130 --> 01:19:37,580
 {\an8}melhor não dar as caras na cidade tão cedo
 depois da bagunça na mansão do lorde.)
 
@@ -4648,21 +4648,21 @@ cadáver?!
 {\an8}Opa, opa, opa, para tudo aí.
 
 1010
-01:20:58,000 --> 01:21:05,125
+01:20:58,000 --> 01:21:05,120
 {\an8}Tenho umas mil coisas pra dizer agora, mas vamos
 começar por isto: o que exatamente você pretende
 fazer com ela aqui?
 
 1011
-01:21:05,125 --> 01:21:05,719
+01:21:05,120 --> 01:21:05,720
 {\an8}Ela parece que foi atacada por um leão!
 
 1012
-01:21:07,500 --> 01:21:09,323
+01:21:07,500 --> 01:21:09,320
 {\an8}Preciso sumir do mapa por um tempo.
 
 1013
-01:21:09,323 --> 01:21:13,620
+01:21:09,320 --> 01:21:13,620
 {\an8}Não posso arriscar mostrar a cara na cidade,
 então queria saber se você deixaria ela ficar
 aqui por enquanto.
@@ -4770,16 +4770,16 @@ aqui, com certeza, ela não vai poder.
 fazer.
 
 1037
-01:23:07,000 --> 01:23:10,321
+01:23:07,000 --> 01:23:10,320
 {\an8}Isto aqui é um negócio, não caridade.
 
 1038
-01:23:10,321 --> 01:23:15,455
+01:23:10,320 --> 01:23:15,450
 {\an8}Se vou gastar meu tempo e dinheiro cuidando
 dela, preciso de algo em troca.
 
 1039
-01:23:15,455 --> 01:23:17,019
+01:23:15,450 --> 01:23:17,020
 {\an8}E não parece que ela tenha muito a oferecer.
 
 1040
@@ -5010,12 +5010,12 @@ você fica vermelho muito fácil.
 {\an8}Ah, naaaada.
 
 1091
-01:27:25,500 --> 01:27:30,422
+01:27:25,500 --> 01:27:30,420
 {\an8}E além do mais, o único motivo de eu vir tanto
 aqui é pra ajudar nos negócios!
 
 1092
-01:27:30,422 --> 01:27:30,805
+01:27:30,420 --> 01:27:30,810
 {\an8}Não pra usar os serviços!
 
 1093
@@ -5113,11 +5113,11 @@ inimigos…
 {\an8}…destrói a todos…
 
 1116
-01:29:15,000 --> 01:29:16,214
+01:29:15,000 --> 01:29:16,210
 {\an8}Ei, hum, Jacopo…
 
 1117
-01:29:16,214 --> 01:29:22,459
+01:29:16,210 --> 01:29:22,460
 {\an8}Sem querer ser indecente, mas acho que ela pode
 estar, hum, sem conserto — e não só fisicamente…
 
@@ -5263,7 +5263,7 @@ que saqueamos da mansão.
 ficar grudada nela o tempo todo.
 
 1152
-01:32:01,000 --> 01:32:06,476
+01:32:01,000 --> 01:32:06,480
 {\an8}Um quarto, um cobertor quente e você dar uma
 olhada de vez em quando já é mais que
 suficiente.
@@ -5357,12 +5357,12 @@ ferida de novo!
 {\an8}Bom, parece que estão se divertindo…
 
 1173
-01:33:35,500 --> 01:33:41,413
+01:33:35,500 --> 01:33:41,410
 {\an8}(Talvez até demais… a julgar por quantos beberam
 até entrar em coma.
 
 1174
-01:33:41,413 --> 01:33:43,083
+01:33:41,410 --> 01:33:43,080
 {\an8}Não que eu não entenda a vontade de comemorar.)
 
 1175
@@ -5399,13 +5399,13 @@ ninguém!
 {\an8}Uma velha amiga minha trabalha lá, só isso!
 
 1182
-01:34:13,500 --> 01:34:18,358
+01:34:13,500 --> 01:34:18,360
 {\an8}Não precisa ficar sem graça! Pode compensar
 trazendo essa bunda pra cá e bebendo com a
 gente!
 
 1183
-01:34:18,358 --> 01:34:19,014
+01:34:18,360 --> 01:34:19,010
 {\an8}Afinal, você foi a estrela do espetáculo!
 
 1184
@@ -5474,13 +5474,13 @@ baixas?
 {\an8}Trio de imbecis, isso sim.
 
 1199
-01:35:27,500 --> 01:35:32,363
+01:35:27,500 --> 01:35:32,360
 {\an8}O único motivo pra você e seu bando saírem
 ilesos é que nós, os escravos, ficamos na linha
 de frente.
 
 1200
-01:35:32,363 --> 01:35:32,775
+01:35:32,360 --> 01:35:32,780
 {\an8}Tem ideia de quantos nós perdemos?
 
 1201
@@ -5526,12 +5526,12 @@ Gratien?)
 {\an8}(Do que diabos é feito o estômago dele?)
 
 1211
-01:36:15,000 --> 01:36:18,977
+01:36:15,000 --> 01:36:18,980
 {\an8}E aí, rapazes! Se acham mesmo que são tudo isso,
 que tal me mostrarem do que são feitos?
 
 1212
-01:36:18,977 --> 01:36:21,000
+01:36:18,980 --> 01:36:21,000
 {\an8}Vamos beber! Quero ver se fazem jus ao "trio de
 patetas" ou seja lá que merda era aquela.
 
@@ -6079,11 +6079,11 @@ conheci.
 {\an8}Já vou! Saio num segundo!
 
 1341
-01:45:40,000 --> 01:45:42,123
+01:45:40,000 --> 01:45:42,120
 {\an8}Descansa um pouco, ouviu?
 
 1342
-01:45:42,123 --> 01:45:47,378
+01:45:42,120 --> 01:45:47,380
 {\an8}Preciso dar uma saída, mas não precisa se
 preocupar com ninguém vindo aqui atrás.
 
@@ -6241,12 +6241,12 @@ pecado grave.
 {\an8}…
 
 1379
-01:48:30,000 --> 01:48:35,366
+01:48:30,000 --> 01:48:35,370
 {\an8}Abandone esses desejos egoístas e dedique-se a
 ajudar o povo.
 
 1380
-01:48:35,366 --> 01:48:37,165
+01:48:35,370 --> 01:48:37,160
 {\an8}O poder que lhe foi dado veio das mãos de Deus.
 
 1381
@@ -6423,12 +6423,12 @@ milagroso.
 {\an8}—?!
 
 1421
-01:51:22,500 --> 01:51:28,143
+01:51:22,500 --> 01:51:28,140
 {\an8}Imagino que deva ser deveras requintado, se o
 que dizem sobre você for verdade.
 
 1422
-01:51:28,143 --> 01:51:29,395
+01:51:28,140 --> 01:51:29,400
 {\an8}Que seu nascimento pôs fim a uma seca terrível.
 
 1423
@@ -6542,11 +6542,11 @@ parecia um altar.
 {\an8}E eu estava nua.
 
 1449
-01:53:25,000 --> 01:53:25,524
+01:53:25,000 --> 01:53:25,520
 {\an8}Não…!
 
 1450
-01:53:25,524 --> 01:53:37,497
+01:53:25,520 --> 01:53:37,500
 {\an8}P-Por que eu— Ora, ora, certamente você — a
 própria filha de Deus — não tem vergonha do
 corpo que seu Pai lhe deu, tem?
@@ -6653,16 +6653,16 @@ convidados.
 {\an8}Olhando turvamente para a multidão, eu orei.
 
 1474
-01:55:17,000 --> 01:55:19,946
+01:55:17,000 --> 01:55:19,950
 {\an8}Orei para que alguém se manifestasse.
 
 1475
-01:55:19,946 --> 01:55:24,267
+01:55:19,950 --> 01:55:24,270
 {\an8}Para que proclamasse a terrível afronta contra o
 Senhor que aquilo era.
 
 1476
-01:55:24,267 --> 01:55:25,900
+01:55:24,270 --> 01:55:25,900
 {\an8}Para que declarasse que eu deveria ser
 libertada.
 
@@ -6754,13 +6754,13 @@ cicatrizes e cortes profundos.
 braços e pernas.
 
 1496
-01:56:58,000 --> 01:57:04,648
+01:56:58,000 --> 01:57:04,650
 {\an8}Em alguns pontos, estava roxa e inchada; em
 outros, a pele parecia se abrir, expondo a carne
 viva e rosada por baixo.
 
 1497
-01:57:04,648 --> 01:57:05,772
+01:57:04,650 --> 01:57:05,770
 {\an8}Por toda parte, eu estava molhada e escorregadia
 de sangue.
 
@@ -6989,11 +6989,11 @@ santa!
 {\an8}Eu lhe imploro!
 
 1547
-02:00:59,000 --> 02:01:00,337
+02:00:59,000 --> 02:01:00,340
 {\an8}Hmpf. Pois bem.
 
 1548
-02:01:00,337 --> 02:01:06,862
+02:01:00,340 --> 02:01:06,860
 {\an8}Faremos assim: se você comer a carne, santa,
 farei vista grossa para o erro do garoto.
 
@@ -7269,21 +7269,21 @@ na bebida…
 mais reservado?
 
 1612
-02:05:53,500 --> 02:06:01,642
+02:05:53,500 --> 02:06:01,640
 {\an8}É muita gentileza sua, mas como eu já disse da
 última vez e da outra antes dessa, não posso.
 
 1613
-02:06:01,642 --> 02:06:01,987
+02:06:01,640 --> 02:06:01,990
 {\an8}Vai contra as regras.
 
 1614
-02:06:03,500 --> 02:06:09,057
+02:06:03,500 --> 02:06:09,060
 {\an8}Qual é, nós dois sabemos que as outras garotas
 já se divertem por fora.
 
 1615
-02:06:09,057 --> 02:06:10,374
+02:06:09,060 --> 02:06:10,370
 {\an8}Se quer saber, a gente daria ótimos amantes.
 
 1616
@@ -7418,12 +7418,12 @@ isso por— Nem ferrando, seu idiota.
 {\an8}Palavras duras…
 
 1647
-02:08:41,000 --> 02:08:46,294
+02:08:41,000 --> 02:08:46,290
 {\an8}É que eu estou cansada de passar pela mesma
 rotina, de novo e de novo.
 
 1648
-02:08:46,294 --> 02:08:47,820
+02:08:46,290 --> 02:08:47,820
 {\an8}Não acaba nunca, não importa quantos eu
 dispense.
 
@@ -7507,21 +7507,21 @@ nojo.
 {\an8}Não sei bem por quê, nem se existe um motivo…
 
 1667
-02:10:24,500 --> 02:10:30,789
+02:10:24,500 --> 02:10:30,790
 {\an8}Não foi algo que aconteceu pra me deixar assim,
 nem um dia em que decidi "Não, não vai rolar".
 
 1668
-02:10:30,789 --> 02:10:31,874
+02:10:30,790 --> 02:10:31,870
 {\an8}Essa merda toda só não é pra mim, simples assim.
 
 1669
-02:10:34,000 --> 02:10:39,967
+02:10:34,000 --> 02:10:39,970
 {\an8}Sabe, às vezes umas garotas vêm me dizer: "Você
 devia arrumar um bom homem, Maria".
 
 1670
-02:10:39,967 --> 02:10:42,270
+02:10:39,970 --> 02:10:42,270
 {\an8}Sei que não falam por mal, mas é frustrante. Não
 quero lidar com isso.
 
@@ -7611,16 +7611,16 @@ entre as pernas.
 quiser encher o saco por causa disso!
 
 1690
-02:12:16,500 --> 02:12:17,795
+02:12:16,500 --> 02:12:17,790
 {\an8}Claro que vai.
 
 1691
-02:12:17,795 --> 02:12:24,900
+02:12:17,790 --> 02:12:24,900
 {\an8}Tenho total confiança na nossa amizade, e sei
 que ela pode crescer ao longo dos anos.
 
 1692
-02:12:24,900 --> 02:12:26,542
+02:12:24,900 --> 02:12:26,540
 {\an8}Eu ser homem e você mulher não muda nada disso.
 
 1693
@@ -8010,13 +8010,13 @@ frente—
 {\an8}Graaaah…
 
 1780
-02:19:08,000 --> 02:19:15,655
+02:19:08,000 --> 02:19:15,660
 {\an8}Seus dentes se cravaram no meu braço, rasgando
 minha carne com uma força que eu nunca imaginei
 que ela tivesse.
 
 1781
-02:19:15,655 --> 02:19:16,205
+02:19:15,660 --> 02:19:16,200
 {\an8}Temi que arrancasse um bom pedaço.
 
 1782
@@ -8104,12 +8104,12 @@ gente não queria fazer mal…
 {\an8}Haaahh…!
 
 1801
-02:20:44,000 --> 02:20:49,411
+02:20:44,000 --> 02:20:49,410
 {\an8}Depois de algum tempo, ela enfim soltou meu
 braço, respirou fundo e se afastou.
 
 1802
-02:20:49,411 --> 02:20:51,517
+02:20:49,410 --> 02:20:51,520
 {\an8}Então pareceu passar a língua pela boca, como se
 tentasse limpá-la.
 
@@ -8213,7 +8213,7 @@ idade.
 distante.
 
 1826
-02:22:32,500 --> 02:22:42,688
+02:22:32,500 --> 02:22:42,690
 {\an8}Considerando tudo por que passara, acordar num
 quarto desconhecido com um estranho tornava
 aquela reação natural, mas ainda assim parecia…
@@ -8255,12 +8255,12 @@ aquela reação natural, mas ainda assim parecia…
 {\an8}É-É… Está mesmo…
 
 1836
-02:23:23,000 --> 02:23:30,825
+02:23:23,000 --> 02:23:30,830
 {\an8}(Droga. Já me acostumei tanto que nem presto
 mais atenção. Mas ela tem razão.
 
 1837
-02:23:30,825 --> 02:23:32,574
+02:23:30,830 --> 02:23:32,570
 {\an8}Dá mesmo pra ouvir vozes através das paredes.)
 
 1838
@@ -8543,12 +8543,12 @@ trabalho com essa aparência.
 olhos.
 
 1903
-02:28:18,500 --> 02:28:23,663
+02:28:18,500 --> 02:28:23,660
 {\an8}Peguei um dos espelhos de mão das prostitutas e
 entreguei à garota, que o aceitou hesitante.
 
 1904
-02:28:23,663 --> 02:28:26,760
+02:28:23,660 --> 02:28:26,760
 {\an8}Parecia menos preocupada com o espelho em si e
 mais desconfiada de que eu pudesse fazer algo
 contra ela.
@@ -8618,13 +8618,13 @@ ficado de boca fechada.)
 {\an8}…
 
 1919
-02:29:43,500 --> 02:29:49,664
+02:29:43,500 --> 02:29:49,660
 {\an8}Só posso imaginar o quanto deve ser horrível
 descobrir o rosto cheio de cicatrizes — ainda
 mais pra uma garota da sua idade.
 
 1920
-02:29:49,664 --> 02:29:50,306
+02:29:49,660 --> 02:29:50,310
 {\an8}Mas não desanime tanto. Elas ainda podem sarar.
 
 1921
@@ -8942,12 +8942,12 @@ tempo que precisar.
 comigo.
 
 1995
-02:35:24,000 --> 02:35:29,842
+02:35:24,000 --> 02:35:29,840
 {\an8}Você tava pensando em levar aquela pobrezinha
 inocente pra morar com você?
 
 1996
-02:35:29,842 --> 02:35:30,950
+02:35:29,840 --> 02:35:30,950
 {\an8}Cara, achei que você tivesse escrúpulos.
 
 1997
@@ -8987,12 +8987,12 @@ tempo atrás.
 {\an8}Calma. Já tô chegando lá.
 
 2005
-02:36:15,000 --> 02:36:20,041
+02:36:15,000 --> 02:36:20,040
 {\an8}Eu e as outras garotas achamos que algum cliente
 tinha passado algo pra ela.
 
 2006
-02:36:20,041 --> 02:36:20,368
+02:36:20,040 --> 02:36:20,370
 {\an8}Não é raro nesse ramo.
 
 2007
@@ -9032,7 +9032,7 @@ achar que não era isso.
 muito ela.
 
 2014
-02:36:59,510 --> 02:37:01,186
+02:36:59,510 --> 02:37:01,190
 {\an8}Chegavam até a persegui-la pelos cortiços.
 
 2015
@@ -9056,22 +9056,22 @@ emocional da pessoa tem consequências físicas.
 a mesma coisa?
 
 2019
-02:37:32,500 --> 02:37:32,882
+02:37:32,500 --> 02:37:32,880
 {\an8}Aham.
 
 2020
-02:37:32,882 --> 02:37:42,133
+02:37:32,880 --> 02:37:42,130
 {\an8}O lorde torturou tanto ela que a destruiu mental
 e emocionalmente, além de tudo o mais, e é isso
 que a gente vê no rosto dela.
 
 2021
-02:37:46,000 --> 02:37:50,863
+02:37:46,000 --> 02:37:50,860
 {\an8}Quer dizer, posso estar completamente errada
 também.
 
 2022
-02:37:50,863 --> 02:37:55,956
+02:37:50,860 --> 02:37:55,960
 {\an8}Vai ver o lorde cortou mesmo o rosto dela e ela
 só não lembra. Ou pode ser outra coisa.
 
@@ -9664,11 +9664,11 @@ cuja fé não é tão forte quanto a sua.
 {\an8}Que terrível tragédia…
 
 2160
-02:47:53,500 --> 02:47:53,897
+02:47:53,500 --> 02:47:53,900
 {\an8}De fato.
 
 2161
-02:47:53,897 --> 02:47:59,627
+02:47:53,900 --> 02:47:59,630
 {\an8}Mas não tema, pois enquanto houver quem tenha
 uma fé tão forte quanto a sua, alguns incrédulos
 não enfraquecerão meu poder.
@@ -10715,11 +10715,11 @@ ficar.
 {\an8}Se alguém te reconhecer, você morre em—
 
 2404
-03:05:48,000 --> 03:05:48,389
+03:05:48,000 --> 03:05:48,390
 {\an8}Gaaaah!
 
 2405
-03:05:48,389 --> 03:05:53,139
+03:05:48,390 --> 03:05:53,140
 {\an8}A vida é curta demais pra ficar se preocupando
 com merda tipo "alguém pode tentar te matar"!
 
@@ -10837,7 +10837,7 @@ espalhados pelo distrito inteiro.
 rápido.
 
 2430
-03:07:35,708 --> 03:07:40,800
+03:07:35,710 --> 03:07:40,800
 {\an8}Então se os guardas do lorde tentarem se
 infiltrar, o disfarce vai por água abaixo num
 instante, hein.
@@ -10877,12 +10877,12 @@ sabe até sem enxergar.
 {\an8}(Ainda… bem que ele está do nosso lado.)
 
 2439
-03:08:15,500 --> 03:08:21,758
+03:08:15,500 --> 03:08:21,760
 {\an8}Bom, se você vai ficar aqui, é melhor eu te
 mostrar mais do que só a nossa taverna.
 
 2440
-03:08:21,758 --> 03:08:22,864
+03:08:21,760 --> 03:08:22,860
 {\an8}Você também vai precisar arranjar trabalho.
 
 2441
@@ -11035,12 +11035,12 @@ nela, mas ela insistiu nisso aí.
 graça aqui.
 
 2476
-03:11:16,500 --> 03:11:21,372
+03:11:16,500 --> 03:11:21,370
 {\an8}Mas garotas vêm e vão, então devia ser de alguma
 que não trabalha mais aqui.
 
 2477
-03:11:21,372 --> 03:11:24,002
+03:11:21,370 --> 03:11:24,000
 {\an8}Mesmo assim, fico chocada que alguém daqui já
 tenha usado um corta-tesão desses.
 
@@ -11643,12 +11643,12 @@ não era a primeira vez que eu a via sem roupas.
 passando dos ossos.
 
 2614
-03:23:01,000 --> 03:23:04,107
+03:23:01,000 --> 03:23:04,110
 {\an8}A pele era tão pálida que eu via as veias azuis
 por baixo.
 
 2615
-03:23:04,107 --> 03:23:05,861
+03:23:04,110 --> 03:23:05,860
 {\an8}E, claro, havia a teia entrecruzada de
 cicatrizes…
 
@@ -11692,12 +11692,12 @@ ficava ali, exposta, sem nenhuma emoção.
 vida.)
 
 2624
-03:23:47,000 --> 03:23:52,061
+03:23:47,000 --> 03:23:52,060
 {\an8}Peguei um pouco da pomada com os dedos e
 espalhei com cuidado sobre a carne ferida.
 
 2625
-03:23:52,061 --> 03:23:54,500
+03:23:52,060 --> 03:23:54,500
 {\an8}Toda vez que minha mão a tocava, ela estremecia,
 mas nunca recuava nem reclamava.
 
@@ -11761,12 +11761,12 @@ vontade.
 {\an8}Você—
 
 2638
-03:25:03,000 --> 03:25:09,879
+03:25:03,000 --> 03:25:09,880
 {\an8}(Achei que suicídio fosse pecado? Automutilação
 é permitida, então?
 
 2639
-03:25:09,879 --> 03:25:11,736
+03:25:09,880 --> 03:25:11,740
 {\an8}Não sei direito como funcionam essas regras…)
 
 2640
@@ -11783,13 +11783,13 @@ vontade.
 enquanto eu passava a pomada.
 
 2643
-03:25:27,500 --> 03:25:34,092
+03:25:27,500 --> 03:25:34,090
 {\an8}Não consegui pensar em assunto nenhum, e não
 queria pressioná-la mais sobre as cicatrizes ou
 o tempo com o lorde.
 
 2644
-03:25:34,092 --> 03:25:35,546
+03:25:34,090 --> 03:25:35,550
 {\an8}Então trabalhei em silêncio, e ela me deixou
 trabalhar em silêncio.
 
@@ -11914,7 +11914,7 @@ depois de se ver no espelho.
 ela não ia querer que sarassem?
 
 2672
-03:28:06,270 --> 03:28:06,769
+03:28:06,270 --> 03:28:06,770
 {\an8}Então por que estava resistindo?
 
 2673
@@ -12103,12 +12103,12 @@ mal, mas te deram um nome bem… infeliz.
 {\an8}Sua terra natal?
 
 2717
-03:31:18,000 --> 03:31:25,113
+03:31:18,000 --> 03:31:25,110
 {\an8}É. Quer dizer, quase não lembro mais nada da
 minha infância.
 
 2718
-03:31:25,113 --> 03:31:26,787
+03:31:25,110 --> 03:31:26,790
 {\an8}Não saberia nem dizer o nome do país.
 
 2719
@@ -12117,11 +12117,11 @@ minha infância.
 língua soava.
 
 2720
-03:31:34,500 --> 03:31:37,577
+03:31:34,500 --> 03:31:37,580
 {\an8}E seu nome não parece ser daqui.
 
 2721
-03:31:37,577 --> 03:31:42,370
+03:31:37,580 --> 03:31:42,370
 {\an8}Parece algo que combinaria certinho com essas
 lembranças da minha terra.
 
@@ -12198,7 +12198,7 @@ humor.
 minúsculo da Terra onde estamos apodrecendo.
 
 2739
-03:33:06,000 --> 03:33:06,694
+03:33:06,000 --> 03:33:06,690
 {\an8}Mais do que você consegue imaginar.
 
 2740
@@ -12410,11 +12410,11 @@ hediondos.
 como obra do Diabo, não de Deus.
 
 2787
-03:36:47,000 --> 03:36:48,326
+03:36:47,000 --> 03:36:48,330
 {\an8}Mas não importava.
 
 2788
-03:36:48,326 --> 03:36:55,359
+03:36:48,330 --> 03:36:55,360
 {\an8}Era meu dever sagrado estender a mão a quem
 precisasse, não importando quanta perseguição eu
 sofresse por isso.
@@ -12494,12 +12494,12 @@ ainda maior na minha cabeça.
 natal.
 
 2807
-03:38:16,500 --> 03:38:22,162
+03:38:16,500 --> 03:38:22,160
 {\an8}Só porque meu nome o lembrava de onde ele veio
 não significava que eu também viesse de lá.
 
 2808
-03:38:22,162 --> 03:38:23,713
+03:38:22,160 --> 03:38:23,710
 {\an8}Sem falar naquele absurdo sobre termos
 antepassados em comum.
 
@@ -12632,11 +12632,11 @@ o aperto sobre ela, nem que fosse só um
 pouquinho.
 
 2836
-03:40:49,000 --> 03:40:51,147
+03:40:49,000 --> 03:40:51,150
 {\an8}Claro, ela tinha a tendência de ser…
 
 2837
-03:40:51,147 --> 03:40:54,062
+03:40:51,150 --> 03:40:54,060
 {\an8}brutalmente direta, o que ficou mais óbvio
 conforme começou a falar mais.
 
@@ -12698,11 +12698,11 @@ mais respeitável do que a alternativa.
 pelos falecidos.
 
 2849
-03:41:55,500 --> 03:41:57,154
+03:41:55,500 --> 03:41:57,150
 {\an8}Ela sempre parecera um tanto…
 
 2850
-03:41:57,154 --> 03:42:00,767
+03:41:57,150 --> 03:42:00,770
 {\an8}anormalmente piedosa, mas havia algo quase
 assustador em sua dedicação àquela tarefa.
 
@@ -12736,12 +12736,12 @@ poderia desperdiçar meu tempo ocioso em
 recreações mundanas."
 
 2856
-03:42:28,500 --> 03:42:35,039
+03:42:28,500 --> 03:42:35,040
 {\an8}Eu sabia que Deus era a figura mais importante
 na vida dela, mas ainda assim parecia exagero.
 
 2857
-03:42:35,039 --> 03:42:35,712
+03:42:35,040 --> 03:42:35,710
 {\an8}Nem um convento era tão draconiano.
 
 2858
@@ -12756,12 +12756,12 @@ muralha espessa que ela construíra ao redor de
 si.
 
 2860
-03:42:47,500 --> 03:42:53,265
+03:42:47,500 --> 03:42:53,270
 {\an8}E era assim que Morgana agia comigo e com as
 garotas do bordel — os mais próximos dela.
 
 2861
-03:42:53,265 --> 03:42:55,756
+03:42:53,270 --> 03:42:55,760
 {\an8}O resto da cidade mal conseguia chegar a
 distância de voz antes de ser barrado.
 
@@ -12837,13 +12837,13 @@ história. É bom pegar o hábito cedo.
 melhorar até lá também.
 
 2878
-03:44:22,500 --> 03:44:29,296
+03:44:22,500 --> 03:44:29,300
 {\an8}Sem contar que tem gente por aí que pega
 qualquer coisa, contanto que tenha partes de
 mulher.
 
 2879
-03:44:29,296 --> 03:44:30,066
+03:44:29,300 --> 03:44:30,070
 {\an8}E se um deles resolver mirar em você?
 
 2880
@@ -12872,7 +12872,7 @@ de cuidado.
 {\an8}Não passou nada!
 
 2886
-03:44:53,970 --> 03:44:58,187
+03:44:53,970 --> 03:44:58,190
 {\an8}Só estou dizendo que existe gente por aí que
 pensa assim, e você precisa se cuidar!
 
@@ -12941,7 +12941,7 @@ perdendo seu tempo.
 {\an8}Não estou sendo pessimista, é só que…
 
 2902
-03:46:09,000 --> 03:46:16,886
+03:46:09,000 --> 03:46:16,890
 {\an8}Então, a menos que você queira continuar com
 essa aparência, o que tem a perder? Vamos logo.
 
@@ -12995,31 +12995,31 @@ pouco.
 {\an8}O que está esperando?
 
 2915
-03:47:15,500 --> 03:47:20,438
+03:47:15,500 --> 03:47:20,440
 {\an8}Suspirei, lancei-lhe um olhar fechado e peguei
 um pouco de pomada com os dedos.
 
 2916
-03:47:20,438 --> 03:47:23,000
+03:47:20,440 --> 03:47:23,000
 {\an8}Morgana inclinou o rosto para o chão, fechou os
 olhos e esperou que eu começasse.
 
 2917
-03:47:25,500 --> 03:47:32,752
+03:47:25,500 --> 03:47:32,750
 {\an8}Havia gente na gangue que pegava no meu pé por
 todo o tempo que eu passava cuidando de Morgana.
 
 2918
-03:47:32,752 --> 03:47:33,507
+03:47:32,750 --> 03:47:33,510
 {\an8}Bem, era mais o Gratien, na verdade.
 
 2919
-03:47:35,500 --> 03:47:40,825
+03:47:35,500 --> 03:47:40,830
 {\an8}"Se fosse eu, já tinha chutado essa pirralha
 ingrata pra fora faz anos.
 
 2920
-03:47:40,825 --> 03:47:42,326
+03:47:40,830 --> 03:47:42,330
 {\an8}Seria outra história se ela fosse bonita,
 claro."
 
@@ -13059,11 +13059,11 @@ tempo inteiro em que eu passava a pomada,
 completamente rígida.
 
 2927
-03:48:23,000 --> 03:48:24,867
+03:48:23,000 --> 03:48:24,870
 {\an8}Agora, estava mais relaxada.
 
 2928
-03:48:24,867 --> 03:48:30,520
+03:48:24,870 --> 03:48:30,520
 {\an8}Eu conseguia até sentir uma espécie de confiança
 emanando dela enquanto meus dedos deslizavam por
 sua pele.
@@ -13088,13 +13088,13 @@ físico direto.
 contornei o rosto dela com a ponta do polegar.
 
 2933
-03:48:54,000 --> 03:48:59,668
+03:48:54,000 --> 03:48:59,670
 {\an8}A maior parte do seu rosto estava descolorida e,
 em alguns pontos, feridas haviam supurado e se
 soltado.
 
 2934
-03:48:59,668 --> 03:49:02,626
+03:48:59,670 --> 03:49:02,630
 {\an8}A pele nos cantos dos lábios estava enrugada e
 repuxada, o que eu só podia imaginar que fosse
 bem doloroso.
@@ -13111,7 +13111,7 @@ dela teria.
 {\an8}(Talvez ela tenha razão.
 
 2937
-03:49:12,700 --> 03:49:16,062
+03:49:12,700 --> 03:49:16,060
 {\an8}Já era pra mostrar algum sinal de melhora a essa
 altura, se fosse melhorar algum dia…)
 
@@ -13123,12 +13123,12 @@ mais decepcionado, o mais frustrado com a
 completa falta de melhora.
 
 2939
-03:49:24,000 --> 03:49:29,274
+03:49:24,000 --> 03:49:29,270
 {\an8}A pomada não era barata, é verdade, mas eu não
 dava a mínima para o dinheiro.
 
 2940
-03:49:29,274 --> 03:49:31,508
+03:49:29,270 --> 03:49:31,510
 {\an8}O que me pegava era a sensação de impotência. De
 que tudo era em vão.
 
@@ -13234,12 +13234,12 @@ chamar sua atenção…
 {\an8}Seu braço… Está cortado…
 
 2964
-03:51:09,500 --> 03:51:13,887
+03:51:09,500 --> 03:51:13,890
 {\an8}Morgana apontou para um corte que aparecia por
 baixo da minha manga.
 
 2965
-03:51:13,887 --> 03:51:17,038
+03:51:13,890 --> 03:51:17,040
 {\an8}Embora não fosse um ferimento muito fundo,
 também estava longe de ser um mero arranhão.
 
@@ -13394,12 +13394,12 @@ os recursos são limitados e, de repente, tem o
 dobro de gente disputando a sua parte?
 
 2999
-03:53:51,500 --> 03:53:58,619
+03:53:51,500 --> 03:53:58,620
 {\an8}O pessoal começou a demarcar território e a
 brigar feio pra defender.
 
 3000
-03:53:58,619 --> 03:54:01,279
+03:53:58,620 --> 03:54:01,280
 {\an8}Estão se assaltando e roubando por migalhas. Uma
 bagunça.
 
@@ -13441,12 +13441,12 @@ cidade?
 pagar impostos?
 
 3009
-03:54:45,500 --> 03:54:50,911
+03:54:45,500 --> 03:54:50,910
 {\an8}Pro lorde e pros homens dele, a gente é só um
 bando de parasitas na terra dele.
 
 3010
-03:54:50,911 --> 03:54:53,017
+03:54:50,910 --> 03:54:53,020
 {\an8}Já é muita sorte ele não se dar ao trabalho de
 expulsar todo mundo.
 
@@ -13609,11 +13609,11 @@ forte do grupo.
 contra o lorde durante a—
 
 3048
-03:57:30,500 --> 03:57:33,525
+03:57:30,500 --> 03:57:33,530
 {\an8}(Deus, o que diabos há de errado comigo?
 
 3049
-03:57:33,525 --> 03:57:37,492
+03:57:33,530 --> 03:57:37,490
 {\an8}Por que estou desenterrando as lembranças mais
 dolorosas dela só pra me gabar?)
 
@@ -13683,11 +13683,11 @@ pra superar o Gratien.
 Inacreditável.)
 
 3065
-03:58:41,000 --> 03:58:41,785
+03:58:41,000 --> 03:58:41,790
 {\an8}Hmpf. Entendi.
 
 3066
-03:58:41,785 --> 03:58:46,318
+03:58:41,790 --> 03:58:46,320
 {\an8}Fica mais fácil me olhar de cima se houver
 alguém que possa me colocar no meu lugar por
 você.
@@ -13937,13 +13937,13 @@ fitou o horizonte e começou a cantarolar.
 {\an8}Mmm, hm hmmm, hmm hm hmmhm hmmmm…
 
 3123
-04:03:04,000 --> 04:03:11,197
+04:03:04,000 --> 04:03:11,200
 {\an8}Não era um hino nem um réquiem para os mortos,
 mas uma canção popular que as garotas do bordel
 às vezes cantavam.
 
 3124
-04:03:11,197 --> 04:03:11,983
+04:03:11,200 --> 04:03:11,980
 {\an8}Ninguém parecia saber quem a havia composto.
 
 3125
@@ -14026,13 +14026,13 @@ baixa, com pausas frequentes.
 {\an8}Desconfiava de todos, inclusive de mim.
 
 3141
-04:04:41,500 --> 04:04:49,208
+04:04:41,500 --> 04:04:49,210
 {\an8}Um dia, fui passar pomada no rosto dela, e ela
 gritou — quase rugiu — para que eu não a
 tocasse.
 
 3142
-04:04:49,208 --> 04:04:50,193
+04:04:49,210 --> 04:04:50,190
 {\an8}Para ser sincero, foi um tanto irritante.
 
 3143
@@ -14088,7 +14088,7 @@ em palavras, vai perder toda a força.)
 {\an8}(Mas é impressionante mesmo.
 
 3154
-04:05:46,520 --> 04:05:51,186
+04:05:46,520 --> 04:05:51,190
 {\an8}Se ela dissesse que sua voz ressuscita os
 mortos, eu quase acreditaria.)
 
@@ -14149,7 +14149,7 @@ ouvindo ela cantar…)
 {\an8}Só estava descansando os olhos.
 
 3167
-04:06:53,767 --> 04:07:02,241
+04:06:53,770 --> 04:07:02,240
 {\an8}E eu já ia acusá-lo de grosseria por ter a
 audácia de me pedir para cantar e depois pegar
 no sono.
@@ -14747,16 +14747,16 @@ já era muito, mas, mais importante ainda…
 dependia da generosidade dos outros.
 
 3300
-04:17:53,500 --> 04:17:58,608
+04:17:53,500 --> 04:17:58,610
 {\an8}Antes de vir para cá, esse pensamento jamais
 teria me ocorrido.
 
 3301
-04:17:58,608 --> 04:18:00,800
+04:17:58,610 --> 04:18:00,800
 {\an8}Eu era sempre quem oferecia generosidade.
 
 3302
-04:18:00,800 --> 04:18:04,172
+04:18:00,800 --> 04:18:04,170
 {\an8}A santa a quem todos — homens, mulheres e
 crianças — recorriam em busca de ajuda.
 
@@ -14876,11 +14876,11 @@ continuar gritando…)
 {\an8}Hã?
 
 3330
-04:20:10,000 --> 04:20:11,029
+04:20:10,000 --> 04:20:11,030
 {\an8}I-na-cre-di-tá-vel!
 
 3331
-04:20:11,029 --> 04:20:17,596
+04:20:11,030 --> 04:20:17,600
 {\an8}Que tipo de monstro faria xxxx com uma garotinha
 como você, te obrigaria a xxxx o xxxx dele e te
 passaria todas as doenças nojentas dele?!
@@ -15400,16 +15400,16 @@ lugar traz os próprios problemas.
 {\an8}Cada uma faz o que bem entende.
 
 3453
-04:29:20,000 --> 04:29:22,747
+04:29:20,000 --> 04:29:22,750
 {\an8}Infelizmente não é tão simples.
 
 3454
-04:29:22,747 --> 04:29:28,658
+04:29:22,750 --> 04:29:28,660
 {\an8}Fica mais difícil se acertar com a comunidade e
 outros negócios quando dá problema.
 
 3455
-04:29:28,658 --> 04:29:30,146
+04:29:28,660 --> 04:29:30,150
 {\an8}E, claro, não temos ninguém nos financiando.
 
 3456
@@ -15480,7 +15480,7 @@ dinheiro?
 mando uns caras investigarem, mas você…
 
 3470
-04:30:48,750 --> 04:30:51,625
+04:30:48,750 --> 04:30:51,620
 {\an8}não parece ser desse tipo. Se estivesse tramando
 algo, acho que ficaria bem na cara.
 
@@ -15491,7 +15491,7 @@ pra saber que não é o emprego dos sonhos da
 maioria.
 
 3472
-04:31:00,430 --> 04:31:03,128
+04:31:00,430 --> 04:31:03,130
 {\an8}Quase todas passamos por poucas e boas, e
 ninguém vem pra cá pra ficar tendo a vida
 revirada.
@@ -15551,7 +15551,7 @@ tiver.
 {\an8}Hum?
 
 3486
-04:31:59,500 --> 04:32:05,966
+04:31:59,500 --> 04:32:05,970
 {\an8}Mais um berro enquanto eu tento dormir e eu
 arranco essa sua cabecinha linda e enfio no meio
 das suas pernas.
@@ -16123,12 +16123,12 @@ acender o fogo!
 {\an8}Aaaah…
 
 3618
-04:41:55,000 --> 04:42:00,514
+04:41:55,000 --> 04:42:00,510
 {\an8}Corri de volta para a cozinha, mas, como eu
 temia, era tarde demais.
 
 3619
-04:42:00,514 --> 04:42:01,864
+04:42:00,510 --> 04:42:01,860
 {\an8}As brasas já tinham se apagado fazia tempo.
 
 3620
@@ -16159,13 +16159,13 @@ pronta, as garotas começaram a sair dos quartos,
 enchendo a cozinha e os arredores de movimento.
 
 3626
-04:42:41,000 --> 04:42:46,357
+04:42:41,000 --> 04:42:46,360
 {\an8}Algumas esfregavam o sono dos olhos com
 preguiça, enquanto outras reclamavam dos
 clientes.
 
 3627
-04:42:46,357 --> 04:42:48,513
+04:42:46,360 --> 04:42:48,510
 {\an8}Demorei um instante para reconhecer algumas em
 roupas simples e sem maquiagem.
 
@@ -16513,12 +16513,12 @@ nenhuma a respeito.
 {\an8}Não sabe como ele é.
 
 3706
-04:48:48,000 --> 04:48:53,891
+04:48:48,000 --> 04:48:53,890
 {\an8}Sim, ele é um homem terrível. Oprime o povo e
 rejeita a palavra de Deus.
 
 3707
-04:48:53,891 --> 04:48:54,965
+04:48:53,890 --> 04:48:54,960
 {\an8}É um louco cruel, impiedoso e bárbaro.
 
 3708
@@ -16814,13 +16814,13 @@ enlouquece de raiva!
 da chefe?!
 
 3776
-04:53:48,000 --> 04:53:56,536
+04:53:48,000 --> 04:53:56,540
 {\an8}Já é loucura elas tocarem esse lugar sozinhas,
 mas permitir — não, torcer por um barco
 afundando?
 
 3777
-04:53:56,536 --> 04:53:57,088
+04:53:56,540 --> 04:53:57,090
 {\an8}Esse lugar é de outro mundo!
 
 3778
@@ -16862,12 +16862,12 @@ cabeça oca.
 {\an8}Eu ajudo a tocar o bordel, nada além disso.
 
 3787
-04:54:43,000 --> 04:54:46,329
+04:54:43,000 --> 04:54:46,330
 {\an8}Imagino que já tenham te contado que aqui não
 tem um gerente formal.
 
 3788
-04:54:46,329 --> 04:54:48,254
+04:54:46,330 --> 04:54:48,250
 {\an8}Então às vezes surgem situações em que a
 presença de um homem é necessária.
 
@@ -16949,7 +16949,7 @@ pra essa garota!
 tratar os clientes assim!
 
 3806
-04:56:05,288 --> 04:56:10,726
+04:56:05,290 --> 04:56:10,730
 {\an8}Fique sabendo que eu passo tanta manteiga nos
 meus clientes que eles ficam todos escorregadios
 quando termino com eles!
@@ -17022,7 +17022,7 @@ disso.
 {\an8}Você não foi…
 
 3823
-04:57:17,820 --> 04:57:22,783
+04:57:17,820 --> 04:57:22,780
 {\an8}criada por lobos no meio do mato e nunca
 aprendeu a se comportar feito gente normal,
 foi…?
@@ -17358,7 +17358,7 @@ você.
 um deserto.
 
 3899
-05:03:08,500 --> 05:03:10,278
+05:03:08,500 --> 05:03:10,280
 {\an8}As moças iam trabalhar, e ele voltava para casa.
 
 3900
@@ -17497,11 +17497,11 @@ verdade por dentro.
 incrivelmente impróprio.
 
 3928
-05:05:36,500 --> 05:05:38,648
+05:05:36,500 --> 05:05:38,650
 {\an8}Além disso, começo a trabalhar amanhã.
 
 3929
-05:05:38,648 --> 05:05:41,562
+05:05:38,650 --> 05:05:41,560
 {\an8}Então provavelmente não vou ter outra chance de
 dormir com você por um tempo.
 
@@ -17605,12 +17605,12 @@ seja?
 {\an8}Hum…
 
 3953
-05:07:23,000 --> 05:07:26,746
+05:07:23,000 --> 05:07:26,750
 {\an8}Bom, você provavelmente não estaria aqui se
 fosse contagioso.
 
 3954
-05:07:26,746 --> 05:07:31,091
+05:07:26,750 --> 05:07:31,090
 {\an8}Por mais gentil que a Maria seja, ela não
 deixaria você aqui se achasse que poderia
 adoecer as outras garotas.
@@ -17649,13 +17649,13 @@ funcional.
 emocionalmente.
 
 3962
-05:08:05,000 --> 05:08:10,077
+05:08:05,000 --> 05:08:10,080
 {\an8}Você pode entender pela lógica que provavelmente
 não ofereço perigo e ainda assim se sentir
 desconfortável…
 
 3963
-05:08:10,077 --> 05:08:10,388
+05:08:10,080 --> 05:08:10,390
 {\an8}ainda querer manter distância.
 
 3964
@@ -17691,7 +17691,7 @@ risco em potencial—
 caso em que não há nada que se possa fazer.
 
 3971
-05:08:35,769 --> 05:08:42,241
+05:08:35,770 --> 05:08:42,240
 {\an8}não sei o quanto posso ajudar, já que nem
 entendo por que alguém ia querer manter
 distância de você…
@@ -18459,17 +18459,17 @@ milagrosos…
 o papel de santa.
 
 4147
-05:22:01,000 --> 05:22:06,398
+05:22:01,000 --> 05:22:06,400
 {\an8}Qual é o problema? Ficou decepcionada? Chateada?
 Pode chorar à vontade.
 
 4148
-05:22:06,398 --> 05:22:08,976
+05:22:06,400 --> 05:22:08,980
 {\an8}Lamente-se e ranja os dentes feito uma
 criancinha chorona.
 
 4149
-05:22:08,976 --> 05:22:10,210
+05:22:08,980 --> 05:22:10,210
 {\an8}Isso também seria divertido à sua maneira.
 
 4150
@@ -18592,11 +18592,11 @@ de charlatã…
 {\an8}É uma reação perfeitamente normal.
 
 4177
-05:24:09,500 --> 05:24:12,446
+05:24:09,500 --> 05:24:12,450
 {\an8}Sentir orgulho… e um senso de superioridade…
 
 4178
-05:24:12,446 --> 05:24:15,211
+05:24:12,450 --> 05:24:15,210
 {\an8}são emoções humanas — ainda mais numa criança
 tão jovem quanto você.
 
@@ -18725,12 +18725,12 @@ além do bordel.
 para o público num palco improvisado de mesas.
 
 4207
-05:26:35,500 --> 05:26:41,412
+05:26:35,500 --> 05:26:41,410
 {\an8}No primeiro dia, ela me arrastou junto, dizendo
 que estava nervosa demais para ir sozinha.
 
 4208
-05:26:41,412 --> 05:26:42,472
+05:26:41,410 --> 05:26:42,470
 {\an8}Então me sentei num canto enquanto ela cantava.
 
 4209
@@ -18792,12 +18792,12 @@ ninguém por perto que não conhecesse Ceren.
 dela.
 
 4219
-05:28:07,000 --> 05:28:13,555
+05:28:07,000 --> 05:28:13,560
 {\an8}Em especial o líder deles… o grandalhão cujo
 nome eu sempre esquecia.
 
 4220
-05:28:13,555 --> 05:28:14,468
+05:28:13,560 --> 05:28:14,470
 {\an8}Sempre que a encontrava, dizia:
 
 4221
@@ -19018,17 +19018,17 @@ enorme rosnando como se fosse devorar a gente
 viva!
 
 4271
-05:32:17,690 --> 05:32:19,398
+05:32:17,690 --> 05:32:19,400
 {\an8}Começou a mandar ver e abriu um buraco no chão —
 sem brincadeira! E nem parou!
 
 4272
-05:32:21,500 --> 05:32:25,853
+05:32:21,500 --> 05:32:25,850
 {\an8}Todas as garotas tiveram que revezar com ele,
 porque uma só não dava conta.
 
 4273
-05:32:25,853 --> 05:32:26,562
+05:32:25,850 --> 05:32:26,560
 {\an8}A casa ficou uivando a noite inteira!
 
 4274
@@ -19282,11 +19282,11 @@ que judia menos do seu corpo.
 {\an8}Eu, cantora…
 
 4332
-05:36:57,500 --> 05:37:00,147
+05:36:57,500 --> 05:37:00,150
 {\an8}Mas a Maria e as garotas são tão boas comigo…
 
 4333
-05:37:00,147 --> 05:37:02,021
+05:37:00,150 --> 05:37:02,020
 {\an8}eu ia me sentir péssima pulando fora depois de
 só um mês…
 
@@ -19332,12 +19332,12 @@ você é um cara muito gentil, Jacky.
 nessa situação.
 
 4343
-05:37:44,500 --> 05:37:50,643
+05:37:44,500 --> 05:37:50,640
 {\an8}Hmm, a maioria dos homens de negócios lógicos
 não tentaria espantar suas funcionárias.
 
 4344
-05:37:50,643 --> 05:37:51,550
+05:37:50,640 --> 05:37:51,550
 {\an8}Eles as explorariam até não sobrar nada.
 
 4345
@@ -19421,12 +19421,12 @@ pensar muito no meu futuro.
 {\an8}Só estamos fazendo o que qualquer um faria.
 
 4362
-05:39:21,500 --> 05:39:26,033
+05:39:21,500 --> 05:39:26,030
 {\an8}Então, ahn, geralmente tento não me intrometer,
 mas fiquei pensando…
 
 4363
-05:39:26,033 --> 05:39:26,903
+05:39:26,030 --> 05:39:26,900
 {\an8}onde você estava antes de vir pra cá?
 
 4364
@@ -19451,7 +19451,7 @@ mas fiquei pensando…
 satisfeita.)
 
 4369
-05:39:48,500 --> 05:39:54,988
+05:39:48,500 --> 05:39:54,990
 {\an8}(Quer dizer, por aqui todo mundo aprende a se
 contentar com o que consegue, mas a Ceren em
 particular parece meio…
@@ -19532,7 +19532,7 @@ aqui.
 própria história triste, não tem?
 
 4387
-05:41:15,330 --> 05:41:15,759
+05:41:15,330 --> 05:41:15,760
 {\an8}Uns mais que outros, talvez.
 
 4388
@@ -19814,12 +19814,12 @@ emburrado e discutir comigo por pelo menos meia
 hora!
 
 4450
-05:46:34,000 --> 05:46:39,451
+05:46:34,000 --> 05:46:39,450
 {\an8}"Hmpf. Um bando de moradores dos cortiços indo
 pra cidade só está pedindo pra passar raiva.
 
 4451
-05:46:39,451 --> 05:46:42,633
+05:46:39,450 --> 05:46:42,630
 {\an8}A menos que você goste de ser tratada feito
 rato, é melhor comemorar na taverna com gente
 conhecida."
@@ -19979,12 +19979,12 @@ outra pessoa!
 imaginar isso…)
 
 4486
-05:49:29,500 --> 05:49:32,512
+05:49:29,500 --> 05:49:32,510
 {\an8}Então chama ela pra ir, Jacky! Capricha no
 convite!
 
 4487
-05:49:32,512 --> 05:49:35,198
+05:49:32,510 --> 05:49:35,200
 {\an8}Leva ela lá, a gente se diverte no festival e
 tudo se acerta entre nós duas!
 
@@ -20083,12 +20083,12 @@ meu rosto, a sabe-se lá quantos estranhos.
 {\an8}Tem razão. Não sou.
 
 4509
-05:51:43,500 --> 05:51:46,678
+05:51:43,500 --> 05:51:46,680
 {\an8}Vai ter tanta gente lá, e todo mundo vai estar
 distraído com a festa.
 
 4510
-05:51:46,678 --> 05:51:48,765
+05:51:46,680 --> 05:51:48,760
 {\an8}Ninguém vai se dar ao trabalho de parar pra
 encarar o rosto de uma garota qualquer.
 
@@ -20107,12 +20107,12 @@ meio de uma multidão dessas.
 folha é na floresta.
 
 4514
-05:52:04,000 --> 05:52:08,159
+05:52:04,000 --> 05:52:08,160
 {\an8}Claro, não acho que você deva ter medo de sair
 em dia nenhum, com festival ou sem.
 
 4515
-05:52:08,159 --> 05:52:09,312
+05:52:08,160 --> 05:52:09,310
 {\an8}Por mim, não há motivo nenhum pra você esconder
 o rosto.
 
@@ -20121,12 +20121,12 @@ o rosto.
 {\an8}Fácil falar…
 
 4517
-05:52:19,000 --> 05:52:24,385
+05:52:19,000 --> 05:52:24,390
 {\an8}Não é isso que eu quero dizer. Eu entendo o
 quanto isso é sério pra você.
 
 4518
-05:52:24,385 --> 05:52:25,837
+05:52:24,390 --> 05:52:25,840
 {\an8}Mas esse festival só acontece uma vez por ano,
 e—
 
@@ -20216,11 +20216,11 @@ muito com ela ultimamente, certo?
 angústia a ela.
 
 4538
-05:53:56,500 --> 05:54:00,485
+05:53:56,500 --> 05:54:00,490
 {\an8}Já sou um peso morto no bordel como estou.
 
 4539
-05:54:00,485 --> 05:54:06,736
+05:54:00,490 --> 05:54:06,740
 {\an8}A última coisa que quero é piorar tudo sendo
 motivo de preocupação. Portanto, irei ao
 festival.
@@ -20336,11 +20336,11 @@ para fazer qualquer um esquecer o veneno do
 lorde que corria por ela.
 
 4562
-05:56:26,000 --> 05:56:27,488
+05:56:26,000 --> 05:56:27,490
 {\an8}Ou talvez fosse esse o objetivo.
 
 4563
-05:56:27,488 --> 05:56:30,881
+05:56:27,490 --> 05:56:30,880
 {\an8}Uma desculpa pra se soltar e escapar das garras
 de ferro do lorde, nem que fosse por um
 instante.
@@ -20548,11 +20548,11 @@ que pensa — que isso te dá ânsia de vômito.
 {\an8}Mais fácil do que você imagina…
 
 4609
-05:59:54,500 --> 05:59:55,382
+05:59:54,500 --> 05:59:55,380
 {\an8}…Espera um pouco.
 
 4610
-05:59:55,382 --> 05:59:59,259
+05:59:55,380 --> 05:59:59,260
 {\an8}Se a Ceren e a Morgana não estavam se falando,
 então não foi ela quem a convidou pra vir?
 
@@ -20705,7 +20705,7 @@ car— proativo!
 {\an8}Certo, tudo bem, vocês venceram.
 
 4645
-06:02:29,730 --> 06:02:32,769
+06:02:29,730 --> 06:02:32,770
 {\an8}Eu vou buscar, então parem com essa bajulação
 insuportável antes que eu vomite.
 
@@ -20743,7 +20743,7 @@ menos uma vez.
 {\an8}É, sério.
 
 4654
-06:03:01,200 --> 06:03:10,347
+06:03:01,200 --> 06:03:10,350
 {\an8}Pelo menos tenha bom senso e diga algo como:
 "Você ficaria deslumbrante com uma coroa de
 flores realçando seus belos cabelos."

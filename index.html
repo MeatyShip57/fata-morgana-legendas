@@ -5,105 +5,148 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A Requiem for Innocence — legendas em português</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&family=Libre+Baskerville&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0d0b10;--ink:#ece6ee;--dim:#a79fb0;--acc:#b0243a;--panel:#1a1520}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
-header{max-width:1240px;margin:auto;padding:20px 16px 8px}
+header,main,footer{max-width:1240px;margin:auto;padding:0 16px}
+header{padding-top:20px}
 h1{font:600 clamp(28px,4vw,44px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0 0 6px}
-header p{margin:0;color:var(--dim)}
-main{max-width:1240px;margin:auto;padding:12px 16px 40px}
-#tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-#tabs button,.ctl button{background:var(--panel);color:var(--ink);border:1px solid #3a3042;border-radius:8px;padding:10px 16px;font:600 15px Inter,sans-serif;cursor:pointer;min-height:44px}
-#tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc)}
-button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+header p{margin:0 0 14px;color:var(--dim)}
+header a{color:#fff}
+footer{padding-bottom:32px;color:var(--dim);font-size:14px}
+
+#stage{position:relative}
 #wrap{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
-#wrap:fullscreen{border-radius:0;aspect-ratio:auto}
 #player{position:absolute;inset:0;width:100%;height:100%}
-#sub{position:absolute;left:4%;right:4%;top:3%;text-align:center;pointer-events:none;font:600 calc(var(--fs,1) * clamp(14px,2.3vw,30px))/1.3 Inter,sans-serif;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000,0 2px 3px #000}
-#sub span{background:rgba(0,0,0,.45);padding:.1em .4em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-#wrap.baixo #sub{top:auto;bottom:12%}
-.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+
+/* legenda no alto */
+#alto{position:absolute;left:4%;right:4%;top:3%;text-align:center;pointer-events:none;color:#fff;
+  font:600 calc(var(--h) * .042 * var(--fs))/1.3 Inter,sans-serif;text-shadow:0 0 4px #000,0 0 4px #000,0 2px 3px #000}
+#alto span{background:rgba(0,0,0,.45);padding:.1em .4em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone;white-space:pre-line}
+
+/* legenda no lugar da caixa de texto do jogo (medidas tiradas do quadro 1280x720) */
+#caixa{position:absolute;left:0;right:0;top:68.8%;bottom:2.8%;pointer-events:none;
+  background:linear-gradient(#0c0a12,#120d1b);border-top:1px solid #ffffff14}
+#caixa p{margin:0;position:absolute;left:8%;right:5%;top:12%;color:#f3eef4;
+  font:calc(var(--h) * .033 * var(--fs))/1.55 "Libre Baskerville",Georgia,serif;text-shadow:0 1px 2px #000}
+#nome{position:absolute;left:3.5%;width:36%;top:65.4%;height:5.8%;pointer-events:none;display:grid;place-items:center;
+  background:linear-gradient(90deg,#4b3266,#4b3266 72%,#4b326600);color:#fff;
+  font:calc(var(--h) * .028 * var(--fs)) "Libre Baskerville",Georgia,serif;text-shadow:0 1px 2px #000}
+[hidden]{display:none!important}
+
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 18px}
+.ctl button,.ctl select{background:var(--panel);color:var(--ink);border:1px solid #3a3042;border-radius:8px;padding:8px 14px;
+  font:600 15px Inter,sans-serif;cursor:pointer;min-height:44px}
+.ctl button[aria-pressed=true]{background:var(--acc);border-color:var(--acc)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#barra{flex:1 1 220px;accent-color:var(--acc);min-height:44px}
+#hora{font-variant-numeric:tabular-nums;color:var(--dim);font-size:14px}
 .ctl label{color:var(--dim);font-size:14px}
-#ajuste{width:90px;font:16px Inter,sans-serif;padding:8px;border-radius:8px;border:1px solid #3a3042;background:var(--panel);color:var(--ink)}
-footer{max-width:1240px;margin:auto;padding:0 16px 32px;color:var(--dim);font-size:14px}
+#ajuste{width:72px;font:16px Inter,sans-serif;padding:8px;border-radius:8px;border:1px solid #3a3042;background:var(--panel);color:var(--ink)}
+
+/* modo tela cheia: página (#tela-cheia) ou tela cheia do sistema */
+body.cine{background:#000;overflow:hidden}
+body.cine header,body.cine footer{display:none}
+body.cine main{max-width:none;padding:0}
+body.cine #stage,#stage:fullscreen{position:fixed;inset:0;background:#000;display:grid;place-items:center}
+body.cine #wrap,#stage:fullscreen #wrap{width:min(100vw,177.78vh);height:min(100vh,56.25vw);aspect-ratio:auto;border-radius:0}
+body.cine .ctl,#stage:fullscreen .ctl{position:absolute;top:8px;left:8px;right:8px;margin:0;padding:8px;border-radius:10px;
+  background:#000c;transition:opacity .3s}
+#stage.quieto .ctl{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.ctl{transition:none}}
 </style>
 </head>
 <body>
 <header>
   <h1>The House in Fata Morgana: A Requiem for Innocence</h1>
-  <p>Gameplay completo com legendas em português. Use o botão "Tela cheia" daqui de baixo para manter a legenda.</p>
+  <p>Gameplay completo com legendas em português. Para assistir ocupando a tela toda, abra o <a href="#tela-cheia">modo tela cheia</a> (tecla F alterna a tela cheia do sistema).</p>
 </header>
 <main>
-  <div id="tabs"></div>
-  <div id="wrap"><div id="player"></div><div id="sub" aria-live="off"></div></div>
-  <div class="ctl">
-    <button id="fs" type="button">Tela cheia</button>
-    <button id="menor" type="button" aria-label="Legenda menor">A−</button>
-    <button id="maior" type="button" aria-label="Legenda maior">A+</button>
-    <button id="pos" type="button">Legenda embaixo</button>
-    <label for="ajuste">Atraso (s)</label>
-    <input id="ajuste" type="number" step="0.5" value="0">
+  <div id="stage">
+    <div id="wrap">
+      <div id="player"></div>
+      <div id="alto" hidden></div>
+      <div id="caixa" hidden><p></p></div>
+      <div id="nome" hidden></div>
+    </div>
+    <div class="ctl">
+      <select id="parte" aria-label="Parte do vídeo"></select>
+      <button id="play" type="button">▶ Play</button>
+      <button id="volta" type="button" aria-label="Voltar 10 segundos">−10s</button>
+      <button id="frente" type="button" aria-label="Avançar 10 segundos">+10s</button>
+      <input id="barra" type="range" min="0" max="1" step="1" value="0" aria-label="Posição no vídeo">
+      <span id="hora">0:00:00</span>
+      <button id="modo" type="button">Legenda: na caixa</button>
+      <button id="menor" type="button" aria-label="Legenda menor">A−</button>
+      <button id="maior" type="button" aria-label="Legenda maior">A+</button>
+      <button id="fs" type="button">Tela cheia</button>
+      <label for="ajuste">Atraso (s)</label>
+      <input id="ajuste" type="number" step="0.5" value="0">
+    </div>
   </div>
 </main>
 <footer>Tradução feita por fã, sem fins comerciais, a partir da versão oficial em inglês (MangaGamer). Vídeo do canal TVR no YouTube.</footer>
 <script>
 {
   const PARTES = [
-    {nome: "Parte 1", video: "TZBnE-pWV_Y", srt: "parte1.srt"},
+    {nome: "Parte 1", video: "TZBnE-pWV_Y", dados: "parte1.json"},
   ];
+  const SEGURA = 8;   // no modo caixa, segura a última fala até 8 s enquanto o jogo ainda a mostra
   const $ = id => document.getElementById(id);
-  const wrap = $("wrap"), sub = $("sub");
-  let player, legs = [], atual = -1, parte = 0, fs = 1;
+  const wrap = $("wrap"), stage = $("stage");
   const salvo = k => { try { return localStorage.getItem(k) } catch { return null } };
   const guarda = (k, v) => { try { localStorage.setItem(k, v) } catch {} };
+  let player, legs = [], parte = 0, fs = +(salvo("fs") || 1), modo = salvo("modo") || "caixa", ultimo = "";
 
-  const tempo = s => { const [h, m, r] = s.split(":"); return +h * 3600 + +m * 60 + parseFloat(r.replace(",", ".")) };
-  function parse(txt) {
-    return txt.replace(/\r/g, "").trim().split(/\n\n+/).map(b => {
-      const l = b.split("\n"), t = l[1].split(" --> ");
-      return {a: tempo(t[0]), b: tempo(t[1]), x: l.slice(2).join("\n").replace(/\{\\[^}]*\}/g, "")};
-    });
+  new ResizeObserver(() => wrap.style.setProperty("--h", wrap.clientHeight + "px")).observe(wrap);
+  wrap.style.setProperty("--fs", fs);
+
+  function achar(t) {   // índice da última legenda que começou até t (busca binária)
+    let lo = 0, hi = legs.length - 1, r = -1;
+    while (lo <= hi) { const m = (lo + hi) >> 1; if (legs[m][0] <= t) { r = m; lo = m + 1 } else hi = m - 1 }
+    return r;
   }
-  function achar(t) {   // busca binária pela legenda que cobre o tempo t
-    let lo = 0, hi = legs.length - 1;
-    while (lo <= hi) {
-      const m = (lo + hi) >> 1;
-      if (legs[m].b <= t) lo = m + 1; else if (legs[m].a > t) hi = m - 1; else return m;
-    }
-    return -1;
+  function mostrar(t) {
+    const i = achar(t), L = legs[i];
+    const ativa = L && t < L[1] + (modo === "caixa" ? SEGURA : 0);
+    const chave = modo + (ativa ? i : -1);
+    if (chave === ultimo) return;
+    ultimo = chave;
+    $("alto").hidden = modo !== "alto" || !ativa;
+    $("caixa").hidden = modo !== "caixa" || !ativa;
+    $("nome").hidden = modo !== "caixa" || !ativa || !L[2];
+    if (!ativa) return;
+    if (modo === "alto") { const s = document.createElement("span"); s.textContent = L[3]; $("alto").replaceChildren(s) }
+    else { $("caixa").firstElementChild.textContent = L[3]; $("nome").textContent = L[2] }
   }
-  function mostrar(i) {
-    if (i === atual) return;
-    atual = i;
-    sub.replaceChildren();
-    if (i < 0) return;
-    const s = document.createElement("span");
-    s.textContent = legs[i].x;          // texto, nunca HTML
-    s.style.whiteSpace = "pre-line";
-    sub.append(s);
-  }
+  const hms = s => { s = Math.max(0, Math.floor(s)); return `${s / 3600 | 0}:${String(s / 60 % 60 | 0).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}` };
+
   async function carregar(i) {
-    parte = i; atual = -1; mostrar(-1);
-    [...$("tabs").children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
-    legs = parse(await (await fetch(PARTES[i].srt)).text());
-    const ini = +(salvo("pos-" + i) || 0);
-    if (player) player.loadVideoById({videoId: PARTES[i].video, startSeconds: ini});
+    parte = i; ultimo = ""; legs = [];
+    $("parte").value = i;
+    legs = await (await fetch(PARTES[i].dados)).json();
+    // na 1ª carga o próprio YT.Player já abre o vídeo; só troca quando o player está pronto
+    if (player?.loadVideoById && player.getVideoData?.().video_id !== PARTES[i].video)
+      player.loadVideoById({videoId: PARTES[i].video, startSeconds: +(salvo("pos-" + i) || 0)});
   }
-  $("tabs").innerHTML = PARTES.map((p, i) => `<button type="button" data-i="${i}">${p.nome}</button>`).join("");
-  $("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) carregar(+b.dataset.i) });
+  $("parte").innerHTML = PARTES.map((p, i) => `<option value="${i}">${p.nome}</option>`).join("");
+  $("parte").onchange = e => carregar(+e.target.value);
 
   window.onYouTubeIframeAPIReady = () => {
     player = new YT.Player("player", {
       videoId: PARTES[0].video,
-      playerVars: {fs: 0, cc_load_policy: 0, rel: 0, playsinline: 1, start: Math.floor(+(salvo("pos-0") || 0))},
+      playerVars: {fs: 0, rel: 0, playsinline: 1, iv_load_policy: 3, start: +(salvo("pos-0") || 0)},
+      events: {onStateChange: e => $("play").textContent = e.data === 1 ? "❚❚ Pausa" : "▶ Play"},
     });
     setInterval(() => {
       if (!player?.getCurrentTime) return;
-      const t = player.getCurrentTime() - (+$("ajuste").value || 0);
-      mostrar(achar(t));
-      if (Math.round(t) % 5 === 0) guarda("pos-" + parte, Math.floor(t));
+      const t = player.getCurrentTime(), d = player.getDuration() || 1;
+      mostrar(t - (+$("ajuste").value || 0));
+      if (document.activeElement !== $("barra")) { $("barra").max = Math.floor(d); $("barra").value = Math.floor(t) }
+      $("hora").textContent = hms(t) + " / " + hms(d);
+      if (Math.floor(t) % 5 === 0) guarda("pos-" + parte, Math.floor(t));
     }, 150);
   };
   const api = document.createElement("script");
@@ -111,12 +154,37 @@ footer{max-width:1240px;margin:auto;padding:0 16px 32px;color:var(--dim);font-si
   document.body.append(api);
   carregar(0);
 
-  $("fs").onclick = () => document.fullscreenElement ? document.exitFullscreen() : wrap.requestFullscreen?.().catch(() => {});
-  const tam = d => { fs = Math.min(2, Math.max(0.6, fs + d)); wrap.style.setProperty("--fs", fs); guarda("fs", fs) };
-  $("menor").onclick = () => tam(-0.1);
-  $("maior").onclick = () => tam(0.1);
-  $("pos").onclick = () => { const b = wrap.classList.toggle("baixo"); $("pos").textContent = b ? "Legenda no alto" : "Legenda embaixo" };
-  fs = +(salvo("fs") || 1); wrap.style.setProperty("--fs", fs);
+  const pular = s => player?.seekTo(player.getCurrentTime() + s, true);
+  const tocar = () => player?.getPlayerState?.() === 1 ? player.pauseVideo() : player?.playVideo();
+  const telaCheia = () => document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen?.().catch(() => {});
+  $("play").onclick = tocar;
+  $("volta").onclick = () => pular(-10);
+  $("frente").onclick = () => pular(10);
+  $("barra").onchange = e => player?.seekTo(+e.target.value, true);
+  $("fs").onclick = telaCheia;
+  const tam = d => { fs = Math.round(Math.min(2, Math.max(.6, fs + d)) * 10) / 10; wrap.style.setProperty("--fs", fs); guarda("fs", fs) };
+  $("menor").onclick = () => tam(-.1);
+  $("maior").onclick = () => tam(.1);
+  const rotulo = () => $("modo").textContent = modo === "caixa" ? "Legenda: na caixa" : "Legenda: no alto";
+  $("modo").onclick = () => { modo = modo === "caixa" ? "alto" : "caixa"; guarda("modo", modo); ultimo = ""; rotulo() };
+  rotulo();
+
+  addEventListener("keydown", e => {
+    if (e.target.matches("input,select")) return;
+    if (e.key === "f" || e.key === "F") telaCheia();
+    else if (e.key === " ") { e.preventDefault(); tocar() }
+    else if (e.key === "ArrowLeft") pular(-5);
+    else if (e.key === "ArrowRight") pular(5);
+  });
+
+  // modo tela cheia pelo link #tela-cheia; os controles somem após 3 s parado
+  const cine = () => document.body.classList.toggle("cine", location.hash === "#tela-cheia");
+  addEventListener("hashchange", cine); cine();
+  let tq;
+  const acorda = () => { stage.classList.remove("quieto"); clearTimeout(tq);
+    if (document.body.classList.contains("cine") || document.fullscreenElement) tq = setTimeout(() => stage.classList.add("quieto"), 3000) };
+  for (const ev of ["mousemove", "touchstart", "keydown"]) addEventListener(ev, acorda, {passive: true});
+  document.addEventListener("fullscreenchange", acorda);
 }
 </script>
 </body>
